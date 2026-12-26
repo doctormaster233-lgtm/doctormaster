@@ -13,17 +13,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sharon Epic Armando — Artist & Developer",
+  title: "Doctor Master",
   description:
     "Artist — singer, comic artist, designer, performer. Developer — builds and deploys the web projects, AI tools, and quantum visualizations that come out of that work.",
   openGraph: {
-    title: "Sharon Epic Armando — Artist & Developer",
+    title: "Doctor Master",
     description: "Artist — singer, comic artist, designer, performer. Developer — builds and deploys the web projects, AI tools, and quantum visualizations that come out of that work.",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Sharon Epic Armando — Artist & Developer",
+    title: "Doctor Master",
     description: "Artist — singer, comic artist, designer, performer. Developer — builds and deploys the web projects, AI tools, and quantum visualizations that come out of that work.",
   },
 };
