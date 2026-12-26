@@ -174,10 +174,10 @@ export default function Home() {
                   Email sharon.epic@bootstraparts.com
                 </a>
                 <a
-                  href="tel:+19022678081"
+                  href="tel:+19025911813"
                   className="rounded-full border border-zinc-700 px-5 py-2 text-sm text-white transition-colors hover:border-zinc-500"
                 >
-                  Call 902-267-8081
+                  Call 902-591-1813
                 </a>
               </div>
             </div>
@@ -186,14 +186,14 @@ export default function Home() {
           <div className="pt-8 space-y-4">
             <p className="text-zinc-500 text-xs">
               Sharon Epic Armando formerly Sharon Elizabeth Hodgson aka Doctor Master in Charlottetown, Prince Edward Island, Canada.{" "}
-              <a href="tel:+19022678081" className="hover:text-white">902-267-8081</a>
+              <a href="tel:+19025911813" className="hover:text-white">902-591-1813</a>
             </p>
             <p className="text-zinc-400">
               <a href="mailto:doctormaster233@gmail.com" className="underline underline-offset-4 hover:text-white">
                 Email me
               </a>
               {" · "}
-              <a href="tel:+19022678081" className="underline underline-offset-4 hover:text-white">902-267-8081</a>
+              <a href="tel:+19025911813" className="underline underline-offset-4 hover:text-white">902-591-1813</a>
             </p>
             <p className="text-zinc-500 text-xs">
               <a href="https://www.anachronicarmy.com" className="underline underline-offset-4 hover:text-white">
